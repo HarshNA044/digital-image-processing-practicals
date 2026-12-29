@@ -3,7 +3,7 @@
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=plastic&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=plastic&logo=opencv&logoColor=white" />
-  <img src="https://img.shields.io/badge/Scikit--Learn-FFCC33?style=plastic&logo=scikitlearn&logoColor=black" />
+  <img src="https://img.shields.io/badge/Scikit--Image-FFCC33?style=plastic&logo=scikitlearn&logoColor=black" />
   <img src="https://img.shields.io/badge/NumPy-013243?style=plastic&logo=numpy&logoColor=white" />
   <img src="https://img.shields.io/badge/Matplotlib-11557C?style=plastic&logo=matplotlib&logoColor=white" />
   <img src="https://img.shields.io/badge/Google--Colab-F37626?style=plastic&logo=googlecolab&logoColor=white" />
